@@ -1,6 +1,8 @@
 <div align="center">
 
-# QuickText 5.0
+# QuickText 5.0 – Free Windows Text Snippet Manager & AI Prompt Manager
+
+**A free Windows quick-copy tool for reusable text, clipboard snippets, AI prompts, and offline personal notes.**
 
 **Your personal notebook and one-click text, link & AI prompt manager for Windows**
 
@@ -27,9 +29,15 @@
 
 ## What is QuickText?
 
-QuickText combines two useful tools in one lightweight Windows app: **a personal notebook** and **a one-click copy manager for reusable text**.
+QuickText is a **free Windows text snippet manager, quick-copy tool, and AI prompt manager**. It combines two useful tools in one lightweight app: **a personal notebook** and **a one-click copy manager for reusable text**. Use it to save reusable text snippets, clipboard-ready templates, AI prompts, notes, and website links in one organized place.
 
-Write something once, save it, and find it whenever you need it. Read it, edit it, organize it, or copy the complete text with a single click.
+Write something once, save it, and find it whenever you need it. Read it, edit it, organize it, or copy the complete text with a single click. QuickText also works as an **offline notes app for Windows**, keeping your saved content in your own Windows user profile.
+
+### QuickText screenshots
+
+![QuickText main window — free Windows text snippet manager and one-click copy tool](docs/screenshots/quicktext-main.png)
+
+![QuickText rich text editor — reusable text templates and personal notes](docs/screenshots/quicktext-editor.png)
 
 ## 1. Save repetitive text once — copy it with one click
 
@@ -46,13 +54,13 @@ Save an item once. When you need it, click the saved entry to copy its complete 
 
 **Find it, click once, and paste wherever you need it.**
 
-## 2. Keep your AI prompts ready
+## 2. AI prompt manager for ChatGPT and other AI tools
 
 Save and organize your ChatGPT prompts and instructions for other AI tools. No more rewriting long prompts or searching through scattered files.
 
 Find the prompt, copy it with one click, and paste it directly into your AI chat.
 
-## 3. Use it as your personal digital notebook
+## 3. Offline personal notes app for Windows
 
 QuickText is more than a copy tool. Use it as a lightweight notebook to:
 
@@ -63,7 +71,7 @@ QuickText is more than a copy tool. Use it as a lightweight notebook to:
 
 Manage reusable text and AI prompts while keeping your own notes in the same organized workspace.
 
-## 4. Save YouTube and website links
+## 4. Save YouTube, website, and online links
 
 Keep YouTube video URLs, websites, articles, online stores, product pages, and social media links inside your saved notes. You can attach clickable hyperlinks to selected text and return to them whenever you need.
 
@@ -126,7 +134,7 @@ You can also support the project by sharing QuickText with your friends and star
 
 ## QuickText چیست؟
 
-QuickText هم‌زمان دو کاربرد دارد: **دفترچه یادداشت شخصی** و **مدیر متن‌های آماده برای کپی سریع**.
+QuickText یک **برنامه رایگان ویندوز برای مدیریت متن‌های آماده (Text Snippets)، کپی سریع، پرامپت هوش مصنوعی و یادداشت‌برداری آفلاین** است. این برنامه هم‌زمان دو کاربرد دارد: **دفترچه یادداشت شخصی** و **مدیر متن‌های آماده برای کپی سریع**.
 
 هر چیزی را که لازم داری مرتب نگه داری، یک بار در QuickText بنویس و ذخیره کن؛ بعداً می‌توانی آن را بخوانی، ویرایش کنی، جستجو کنی یا فقط با یک کلیک کپی کنی.
 
